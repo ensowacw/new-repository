@@ -1,0 +1,15 @@
+{
+  "name": "juice",
+  "displayName": "Juice",
+  "version": "1.0.0",
+  "description": "Juice designs websites, app screens, emails and slides with real taste.",
+  "author": {
+    "name": "Juice",
+    "url": "https://tryjuice.ai"
+  },
+  "homepage": "https://tryjuice.ai/platform/docs/agents",
+  "license": "MIT",
+  "logo": "./assets/logo.png",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

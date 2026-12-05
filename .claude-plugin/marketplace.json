@@ -1,0 +1,12 @@
+{
+  "name": "juice-plugins",
+  "owner": { "name": "Juice", "url": "https://tryjuice.ai" },
+  "plugins": [
+    {
+      "name": "juice",
+      "source": "./plugins/juice",
+      "description": "Juice designs websites, app screens, emails and slides with real taste.",
+      "version": "1.0.0"
+    }
+  ]
+}

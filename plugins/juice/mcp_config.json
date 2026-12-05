@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "juice": {
+      "serverUrl": "https://api.tryjuice.ai/mcp"
+    }
+  }
+}
